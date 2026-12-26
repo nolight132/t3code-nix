@@ -1,27 +1,27 @@
 {
   "stable": {
-    "version": "0.1.17",
+    "version": "0.1.18",
     "sources": {
       "x86_64": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17/T3-Code-x86_64.AppImage",
-        "hash": "sha256-lbiapjqzGdylyBeXUNB9I7j7we4NUGkQHnpAmX6SacQ="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18/T3-Code-x86_64.AppImage",
+        "hash": "sha256-djVZzTKDLRtku+Kf7s/ayzAKS8UbGieU4XfEWPHB9ow="
       },
       "arm64": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17/T3-Code-arm64.AppImage",
-        "hash": "sha256-H9r8Zk+NxHCJczw7RnXS/d0ZoLB0XXop/ajhxoHuoX0="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18/T3-Code-arm64.AppImage",
+        "hash": "sha256-5mUjbhFOmResS+W2uF7hPMiJtQ4F+l5i3aaw0PNuTeo="
       }
     }
   },
   "nightly": {
-    "version": "0.1.18-nightly.20261225.6800",
+    "version": "0.1.18-nightly.20261226.6805",
     "sources": {
       "x86_64": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261225.6800/T3-Code-Nightly-x86_64.AppImage",
-        "hash": "sha256-dbrCWKRJLVjzYXjs+QGrIx3B0v4U1qRV2XEpGLr2wRA="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261226.6805/T3-Code-Nightly-x86_64.AppImage",
+        "hash": "sha256-VpZOJmCE4Z/uO+4h9EO0zNgSD73bLZHu6mczN3IYc3k="
       },
       "arm64": {
-        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261225.6800/T3-Code-Nightly-arm64.AppImage",
-        "hash": "sha256-w0mwgWDsscP7P/egU72yqsG931JataGH+z6uT5pLy3s="
+        "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18-nightly.20261226.6805/T3-Code-Nightly-arm64.AppImage",
+        "hash": "sha256-XoUZt3uBnkErs2E8hxU5ca8G1/GbV2FBnrfkPE3h1jo="
       }
     }
   }
